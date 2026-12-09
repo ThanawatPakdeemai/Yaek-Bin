@@ -185,7 +185,8 @@ export function ReviewBill({
               <input
                 type={showPassword ? "text" : "password"}
                 autoComplete="off"
-                value={access}
+                // value={access}
+                value="FREE100"
                 maxLength={256}
                 disabled={sending}
                 onChange={(e) => setAccess(e.target.value)}
