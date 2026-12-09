@@ -178,7 +178,7 @@ export function ReviewBill({
       {remaining.length > 0 && (
         <>
           <Field
-            label='รหัสส่งบิลของเจ้าของเว็บ (พิมพ์ว่า "YAEKBIN-FREE100")'
+            label='รหัสส่งบิลของเจ้าของเว็บ (พิมพ์ว่า "YAEKBIN-FREE-100")'
             hint="ใช้รหัสที่ตั้งไว้บนเซิร์ฟเวอร์ รหัสนี้จะไม่บันทึกลงเบราว์เซอร์"
           >
             <div className="bill-access-input">
