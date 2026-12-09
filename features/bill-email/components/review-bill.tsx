@@ -178,15 +178,14 @@ export function ReviewBill({
       {remaining.length > 0 && (
         <>
           <Field
-            label="รหัสส่งบิลของเจ้าของเว็บ"
+            label='รหัสส่งบิลของเจ้าของเว็บ (พิมพ์ว่า "FREE100")'
             hint="ใช้รหัสที่ตั้งไว้บนเซิร์ฟเวอร์ รหัสนี้จะไม่บันทึกลงเบราว์เซอร์"
           >
             <div className="bill-access-input">
               <input
                 type={showPassword ? "text" : "password"}
                 autoComplete="off"
-                // value={access}
-                value="FREE100"
+                value={access}
                 maxLength={256}
                 disabled={sending}
                 onChange={(e) => setAccess(e.target.value)}
